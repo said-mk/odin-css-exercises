@@ -1,19 +1,42 @@
 .header  {
   font-family: monospace;
   background: papayawhip;
+  display: flex;
+  padding: 16px;
+  align-items: center;
+  justify-content: center;
+
+  
 }
 
 .logo {
+  min-width: 0;
   font-size: 48px;
   font-weight: 900;
   color: tomato;
   background: white;
   padding: 4px 32px;
-}
+  margin: auto;
+  flex: 0 1 auto;
+  
 
+}
+.left-links, .right-links{
+  margin: 0;
+  padding: 0;
+  display: flex;
+  min-width: 0;
+  flex: 0 1 auto;
+}
 ul {
   /* this removes the dots on the list items*/
   list-style-type: none;
+  padding: 0;
+  margin: auto;
+  display: flex;
+  gap: 24px;
+  min-width: 0;
+  flex: 0 1 auto;
 }
 
 a {
@@ -22,4 +45,5 @@ a {
   padding: 8px;
   /* this removes the line under the links */
   text-decoration: none;
+
 }
