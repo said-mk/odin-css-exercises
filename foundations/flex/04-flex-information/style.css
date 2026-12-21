@@ -2,10 +2,35 @@ body {
   font-family: 'Courier New', Courier, monospace;
 }
 
+ .info{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content:center;
+  
+}
+.info-title{
+  text-align:center;
+  
+}
+.img-text {
+  display: flex;
+  gap: 52px;
+  margin: 32px;
+  padding: 0px 32px;
+
+}
+.one, .two, .three, .four{
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content:center;
+}
 img {
   width: 100px;
   height: 100px;
 }
+
 
 .title {
   font-size: 36px;
