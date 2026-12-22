@@ -5,6 +5,26 @@ body {
   margin: 0;
   overflow: hidden;
   font-family: Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between
+}
+.header{
+  display: flex;
+  justify-content: space-between;
+
+}
+ul{
+  list-style-type: none;
+  padding-left:0;
+  display:flex;
+  gap: 8px;
+  margin:8px;
+
+}
+a{
+  text-decoration:none;
+  color: #4d4c4c68;
 }
 
 img {
@@ -23,4 +43,18 @@ input {
   border-radius: 16px;
   padding: 8px 24px;
   width: 400px;
+}
+
+.content{
+  display:flex;
+  align-items: center;
+  justify-content:center;
+  flex-direction: column;
+}
+
+.footer{
+  display: flex;
+  justify-content: space-between;
+  background-color: #eee;
+
 }
